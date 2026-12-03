@@ -1,6 +1,8 @@
 # DesktopImageWriter
 Tool that embeds computer-specific and department-specific support information onto the Windows Desktop Background/Wallpaper
 
+# ***This system has been replaced with the Wallpaper Designer tool in [Windows Audio And Display Baseline Enforcer](https://github.com/mefranklin6/Windows-Audio-and-Display-Baseline-Enforcer)***
+
 Written for and at CSU Chico to reduce confusion over what office/department supports each computer, but can be useful in other orginizations.
 
 ## How-To:
